@@ -84,38 +84,3 @@ Preview the production build:
 ```bash
 npm run preview
 ```
-
-## 5. Suggested Screenshots for the Report
-
-Take screenshots of the following pages and add them to Chapter 5 or Appendix:
-
-1. Dashboard
-2. Drug Verification
-3. Cold Chain Monitor
-4. Recall Management
-5. Audit & Compliance
-6. PharmaShield AI Agent
-7. Analytics
-8. Prototype Documentation
-
-## 6. Prototype Limitation
-
-The current prototype demonstrates the interface and logic of the proposed system but does not submit transactions to a real Hyperledger Fabric ledger. In a production version, the frontend should connect to:
-
-- Hyperledger Fabric network
-- Fabric CA and MSP identity management
-- Chaincode smart contracts
-- Backend API gateway
-- Off-chain database or IPFS-like document storage
-- Real IoT gateway and sensor data pipeline
-- Trained AI anomaly detection service
-
-This limitation should be stated clearly in the report to avoid overstating the implementation scope.
-
-## 7. GitHub Repository
-
-Add your GitHub repository link here after uploading the project:
-
-```text
-https://github.com/YOUR_USERNAME/pharmchain-pharmaceutical-supply-chain
-```
